@@ -1,0 +1,15 @@
+{
+	"bootstrapped": true,
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"CMake",
+		"LSP",
+		"LSP-clangd",
+		"Package Control",
+		"Theme - SoDaReloaded",
+		"Visual Studio Code Plus Scheme",
+	],
+}
